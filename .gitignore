@@ -1,0 +1,37 @@
+# ----- Secrets — NEVER commit -----
+service-account.json
+*.pem
+*.key
+.env
+.env.*
+!.env.example
+
+# ----- Claude Code local state (machine-specific) -----
+.claude/settings.local.json
+settings.local.json
+
+# ----- Python -----
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# ----- OS -----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ----- IDE / editors -----
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ----- Optional: project-specific analysis files -----
+# Uncomment these if you do NOT want to publish the worked example / generated doc:
+Citicoline_IRD_Analysis.docx
+build_doc.js
