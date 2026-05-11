@@ -66,9 +66,7 @@ python scripts/predict.py BindingDB_Kd '{"{Drug SMILES}": "CCO", "{Target amino 
 Loop over candidates by calling `scripts/predict.py` once per drug, then summarize results in a table.
 
 ## Setup requirements
-- Google Cloud auth — either:
-  - A service account key at `<skill>/service-account.json`, **or**
-  - Application Default Credentials via `gcloud auth application-default login`.
+- Google Cloud auth: service account key **required** at `<skill>/service-account.json`. gcloud user login is not used.
 - Python: `pip install google-cloud-aiplatform google-auth requests`
 - Vertex AI endpoint must be deployed (config is hardcoded in `scripts/predict.py`)
 

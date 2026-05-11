@@ -86,7 +86,8 @@ def check_bbb(drug_smiles: str) -> str:
 @mcp.tool()
 def check_binding(drug_smiles: str, protein_sequence: str) -> str:
     """Check how strongly a drug molecule binds to a protein target.
-
+    This is the most important tool for Dr. Bansal's IRD research.
+    
     Args:
         drug_smiles: The drug's SMILES string.
         protein_sequence: The target protein's amino acid sequence (e.g., MKTLLILAVF...).
